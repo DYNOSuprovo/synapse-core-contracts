@@ -237,3 +237,11 @@ the events vector's order, not merely presence.
 
 | Entry point | Events emitted | Guaranteed order |
 | --- | --- | --- |
+
+## Keyboard navigation and accessibility notes
+
+When reading this guide with a keyboard or screen reader:
+
+- **Headings:** Jump between sections using heading navigation (for example \H\ in NVDA/JAWS browse mode or \VO+Command+H\ in VoiceOver).
+- **Tables:** Move across cells with your screen reader's table navigation shortcuts (\Ctrl+Alt+Arrow\ keys in NVDA/JAWS or \VO+Arrow\ keys in VoiceOver); column headers are announced with each cell.
+- **Code blocks:** Use \Tab\ to reach a code block's copy button (where rendered by GitHub or your docs viewer) and press \Enter\/\Space\ to copy without selecting text manually. Inside scrollable code blocks, focus the block and use the horizontal/vertical arrow keys to pan.
